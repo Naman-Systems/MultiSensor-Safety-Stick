@@ -34,6 +34,8 @@ Through the integration of ultrasonic sensors, the Smart Stick swiftly identifie
 | Companion App | MIT App Inventor + Pushbullet | Caregiver location monitoring interface |
 
 ---
+## Project Image
+<img width="516" height="1280" alt="SmartStick" src="https://github.com/user-attachments/assets/372621f8-bfa7-46d1-b4b8-1b50d58a9891" />
 
 ## 🛠️ Hardware Requirements
 
